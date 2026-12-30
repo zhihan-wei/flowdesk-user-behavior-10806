@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowDesk · 团队空间用户行为看板</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-container" id="page-container">
+    <header class="top-header">
+      <div>
+        <h1>FlowDesk · 团队空间用户行为看板</h1>
+        <p class="subtitle">上线 6 周采用情况复盘（UTC 2026-09-07 至 2026-10-18）· B1 Visual Coding 数据看板 · 纯离线本地数据与原生 SVG 渲染</p>
+      </div>
+      <div class="header-badges">
+        <span class="badge">无境外 CDN</span>
+        <span class="badge">CC0-1.0 合成数据</span>
+      </div>
+    </header>
+
+    <section class="card filter-card" aria-label="筛选与导出">
+      <div class="filter-bar" id="filter-bar">
+        <label class="field">
+          <span class="field-label">获客渠道</span>
+          <select id="filter-channel" data-testid="filter-channel">
+            <option value="all">全部渠道</option>
+            <option value="Organic">Organic</option>
+            <option value="Paid Search">Paid Search</option>
+            <option value="Referral">Referral</option>
+            <option value="Social">Social</option>
+            <option value="Email">Email</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">团队规模</span>
+          <select id="filter-team" data-testid="filter-team">
+            <option value="all">全部规模</option>
+            <option value="1-5">1-5 人</option>
+            <option value="6-20">6-20 人</option>
+            <option value="21+">21+ 人</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">开始日期 (UTC)</span>
+          <input type="date" id="filter-start" min="2026-09-07" max="2026-10-18" value="2026-09-07" data-testid="filter-start" />
+        </label>
+        <label class="field">
+          <span class="field-label">结束日期 (UTC)</span>
+          <input type="date" id="filter-end" min="2026-09-07" max="2026-10-18" value="2026-10-18" data-testid="filter-end" />
+        </label>
+        <div class="filter-actions">
+          <button type="button" id="btn-reset" class="btn btn-ghost" data-testid="btn-reset">重置筛选</button>
+          <button type="button" id="btn-export" class="btn btn-primary" data-testid="btn-export">导出 CSV</button>
+        </div>
+        <div class="scope-counter" aria-live="polite">
+          当前筛选保留事件数：<strong id="scoped-event-count" data-testid="scoped-event-count">—</strong> 行
+        </div>
+      </div>
+    </section>
+
+    <div id="load-error" class="error-banner" hidden></div>
+
+    <section class="kpi-grid" id="kpi-grid" aria-label="核心指标">
+      <article class="card kpi-card" data-testid="kpi-card-activated">
+        <h2 class="kpi-title">总激活用户数</h2>
+        <div class="kpi-value" id="kpi-activated" data-testid="kpi-activated">—</div>
+        <p class="kpi-note" id="kpi-activated-note">完成 5 步漏斗用户</p>
+      </article>
+      <article class="card kpi-card" data-testid="kpi-card-rate">
+        <h2 class="kpi-title">整体激活转化率</h2>
+        <div class="kpi-value" id="kpi-rate" data-testid="kpi-activation-rate">—</div>
+        <p class="kpi-note" id="kpi-rate-note">激活人数 / 注册人数</p>
+      </article>
+      <article class="card kpi-card" data-testid="kpi-card-d7">
+        <h2 class="kpi-title">第 7 日留存率</h2>
+        <div class="kpi-value" id="kpi-d7" data-testid="kpi-d7">—</div>
+        <p class="kpi-note" id="kpi-d7-note">各注册周人数加权</p>
+      </article>
+      <article class="card kpi-card" data-testid="kpi-card-core">
+        <h2 class="kpi-title">人均核心动作次数</h2>
+        <div class="kpi-value" id="kpi-core" data-testid="kpi-core">—</div>
+        <p class="kpi-note" id="kpi-core-note">激活后 7 日内核心动作均值</p>
+      </article>
+    </section>
+
+    <section class="mid-grid">
+      <article class="card span-5 funnel-card" id="funnel-card">
+        <div class="card-head">
+          <h2>5 步激活漏斗</h2>
+          <span class="hint" id="funnel-hint">点击任一步查看该步到达用户明细</span>
+        </div>
+        <div id="funnel-list" class="funnel-list" role="list"></div>
+        <div id="member-panel" class="member-panel" aria-live="polite">
+          <div class="member-empty">未选中具体漏斗步骤：点击上方任一步骤条形可高亮并查看成员明细。</div>
+        </div>
+      </article>
+
+      <article class="card span-7 heatmap-card" id="heatmap-card">
+        <div class="card-head">
+          <h2>7 日留存热力矩阵（按注册周）</h2>
+          <span class="hint">D7 列高亮 · 悬停看分子/分母</span>
+        </div>
+        <div id="heatmap-wrap" class="heatmap-wrap"></div>
+        <div class="heat-legend">
+          <span>低</span>
+          <span class="swatch" style="background:#EFF6FF"></span>
+          <span class="swatch" style="background:#BFDBFE"></span>
+          <span class="swatch" style="background:#60A5FA"></span>
+          <span class="swatch" style="background:#2563EB"></span>
+          <span class="swatch" style="background:#1E3A8A"></span>
+          <span>高</span>
+          <span class="legend-sep">|</span>
+          <span>色值与对比度遵循 visual_style.md</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="card trend-card" id="trend-card">
+      <div class="card-head trend-head">
+        <h2>日行为趋势与异常波峰归因</h2>
+        <div class="metric-switch" role="group" aria-label="趋势指标切换">
+          <button type="button" class="metric-btn is-active" data-metric="view_landing">落地页访问</button>
+          <button type="button" class="metric-btn" data-metric="sign_up">注册数</button>
+          <button type="button" class="metric-btn" data-metric="first_core_action">首次核心协作</button>
+        </div>
+      </div>
+      <div class="legend-line">
+        <span><span class="dot dot-peak"></span>异常波峰（&gt;1.6× 前7日均值）</span>
+        <span><span class="dot dot-dip"></span>异常低谷（&lt;0.6× 前7日均值）</span>
+        <span class="hint">点击圆点或下方日期标签打开右侧下钻抽屉</span>
+      </div>
+      <div id="trend-svg-wrap" class="trend-svg-wrap"></div>
+      <div id="anomaly-chips" class="anomaly-chips"></div>
+    </section>
+
+    <footer class="data-footer">
+      <div id="cleaning-audit" data-testid="cleaning-audit">清洗审计加载中…</div>
+      <div id="export-status" data-testid="export-status">导出说明：导出当前筛选下清洗去重后的保留事件 CSV，行数与上方“当前筛选保留事件数”一致。</div>
+    </footer>
+  </div>
+
+  <div id="drawer-overlay" class="drawer-overlay" hidden></div>
+  <aside id="anomaly-drawer" class="anomaly-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" hidden data-testid="anomaly-drawer">
+    <div class="drawer-head">
+      <h2 id="drawer-title">异常日期下钻</h2>
+      <button type="button" id="drawer-close" class="btn btn-ghost btn-sm" aria-label="关闭抽屉" data-testid="drawer-close">关闭 ✕</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <pre id="autotest-json" hidden></pre>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

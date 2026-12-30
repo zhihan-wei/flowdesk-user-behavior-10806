@@ -1,0 +1,102 @@
+{
+  "mode": "uitest",
+  "all_pass": true,
+  "tests": [
+    {
+      "name": "initial_default_funnel_counts",
+      "pass": true,
+      "detail": [
+        3938,
+        1621,
+        1424,
+        1164,
+        913
+      ]
+    },
+    {
+      "name": "channel_Organic_updates_kpi_and_url",
+      "pass": true,
+      "detail": {
+        "url": "?channel=Organic",
+        "kpi_activated": 293
+      }
+    },
+    {
+      "name": "cross_filter_Organic_1-5",
+      "pass": true,
+      "detail": {
+        "kpi_activated": 119,
+        "url": "?channel=Organic&team_size=1-5"
+      }
+    },
+    {
+      "name": "funnel_step3_highlight_and_member_total",
+      "pass": true,
+      "detail": {
+        "selected_rows": 1,
+        "member_total": 203,
+        "funnel_step3": 203
+      }
+    },
+    {
+      "name": "drawer_open_and_escape_close",
+      "pass": true,
+      "detail": {
+        "opened": true,
+        "closed_by_esc": true
+      }
+    },
+    {
+      "name": "drawer_close_button_and_overlay",
+      "pass": true,
+      "detail": {
+        "closed_by_btn": true,
+        "closed_by_overlay": true
+      }
+    },
+    {
+      "name": "url_popstate_sync",
+      "pass": true,
+      "detail": {
+        "channel": "Email"
+      }
+    },
+    {
+      "name": "narrow_window_no_exception",
+      "pass": true,
+      "detail": {
+        "activated": 28,
+        "rate": 0.3146067415730337
+      }
+    },
+    {
+      "name": "strict_zero_sample_empty_state_and_csv",
+      "pass": true,
+      "detail": {
+        "scoped": 0,
+        "kpi_text": [
+          "0",
+          "0.0%",
+          "0.0%",
+          "0.00"
+        ],
+        "export_rows": 0,
+        "export_lines": 1
+      }
+    }
+  ],
+  "base_checks": {
+    "no_horizontal_scroll": true,
+    "scroll_width": 1440,
+    "inner_width": 1440,
+    "kpi_four_on_same_row": true,
+    "kpi_four_equal_grid_span": true,
+    "kpi_min_text_contrast": 7.58,
+    "funnel_row_count": 5,
+    "heatmap_row_count": 5,
+    "export_rows": 11765,
+    "export_csv_data_lines": 11765,
+    "scoped_event_count": 11765,
+    "export_rows_match_scoped": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "mode": "snapshot",
+  "filters": {
+    "channel": "all",
+    "team_size": "all",
+    "start_date": "",
+    "end_date": "",
+    "metric": "view_landing"
+  },
+  "kpi": {
+    "activated_users": 913,
+    "signups_total": 1650,
+    "activation_rate": 0.5533333333333333,
+    "d7_retention_rate": 0.21212121212121213,
+    "avg_core_actions": 2.968236582694414
+  },
+  "funnel": {
+    "steps": [
+      "view_landing",
+      "sign_up",
+      "create_team",
+      "invite_member",
+      "first_core_action"
+    ],
+    "counts": [
+      3938,
+      1621,
+      1424,
+      1164,
+      913
+    ],
+    "step_rates": [
+      1,
+      0.4116302691721686,
+      0.878470080197409,
+      0.8174157303370787,
+      0.7843642611683849
+    ],
+    "dropoffs": [
+      0,
+      2317,
+      197,
+      260,
+      251
+    ]
+  },
+  "anomalies_keys": [
+    "2026-09-19",
+    "2026-09-28",
+    "2026-10-07"
+  ],
+  "displayed": {
+    "activated": "913",
+    "rate": "55.3%",
+    "d7": "21.2%",
+    "core": "2.97",
+    "scoped": "11,765"
+  },
+  "url": "?autotest=1",
+  "base_checks": {
+    "no_horizontal_scroll": true,
+    "scroll_width": 1280,
+    "inner_width": 1280,
+    "kpi_four_on_same_row": true,
+    "kpi_four_equal_grid_span": true,
+    "kpi_min_text_contrast": 7.58,
+    "funnel_row_count": 5,
+    "heatmap_row_count": 5,
+    "export_rows": 11765,
+    "export_csv_data_lines": 11765,
+    "scoped_event_count": 11765,
+    "export_rows_match_scoped": true
+  }
+}

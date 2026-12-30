@@ -1,0 +1,3362 @@
+$ python3 scripts/verify_metrics.py --self-test
+exit_code=0
+SELF-TEST PASSED: dedupe, timezone equivalence, UTM alias, 7-day activation boundary
+
+$ python3 scripts/verify_metrics.py --channel Organic --team-size 1-5
+exit_code=0
+{
+  "filters": {
+    "channel": "Organic",
+    "team_size": "1-5",
+    "start_date": "",
+    "end_date": "",
+    "metric": "view_landing"
+  },
+  "kpi": {
+    "activated_users": 119,
+    "signups_total": 236,
+    "activation_rate": 0.5042372881355932,
+    "d7_retention_rate": 0.1864406779661017,
+    "avg_core_actions": 3.0
+  },
+  "funnel": {
+    "steps": [
+      "view_landing",
+      "sign_up",
+      "create_team",
+      "invite_member",
+      "first_core_action"
+    ],
+    "counts": [
+      347,
+      230,
+      203,
+      157,
+      119
+    ],
+    "step_rates": [
+      1.0,
+      0.6628242074927954,
+      0.8826086956521739,
+      0.7733990147783252,
+      0.7579617834394905
+    ],
+    "dropoffs": [
+      0,
+      117,
+      27,
+      46,
+      38
+    ]
+  },
+  "heatmap": [
+    {
+      "cohort_week": "2026-09-07",
+      "size": 37,
+      "retained_counts": [
+        17,
+        11,
+        4,
+        5,
+        3,
+        5,
+        7
+      ],
+      "rates": [
+        0.4594594594594595,
+        0.2972972972972973,
+        0.10810810810810811,
+        0.13513513513513514,
+        0.08108108108108109,
+        0.13513513513513514,
+        0.1891891891891892
+      ],
+      "d7_rate": 0.1891891891891892
+    },
+    {
+      "cohort_week": "2026-09-14",
+      "size": 41,
+      "retained_counts": [
+        17,
+        5,
+        7,
+        6,
+        6,
+        5,
+        8
+      ],
+      "rates": [
+        0.4146341463414634,
+        0.12195121951219512,
+        0.17073170731707318,
+        0.14634146341463414,
+        0.14634146341463414,
+        0.12195121951219512,
+        0.1951219512195122
+      ],
+      "d7_rate": 0.1951219512195122
+    },
+    {
+      "cohort_week": "2026-09-21",
+      "size": 49,
+      "retained_counts": [
+        28,
+        13,
+        11,
+        5,
+        8,
+        10,
+        11
+      ],
+      "rates": [
+        0.5714285714285714,
+        0.2653061224489796,
+        0.22448979591836735,
+        0.10204081632653061,
+        0.16326530612244897,
+        0.20408163265306123,
+        0.22448979591836735
+      ],
+      "d7_rate": 0.22448979591836735
+    },
+    {
+      "cohort_week": "2026-09-28",
+      "size": 50,
+      "retained_counts": [
+        29,
+        9,
+        9,
+        12,
+        7,
+        9,
+        7
+      ],
+      "rates": [
+        0.58,
+        0.18,
+        0.18,
+        0.24,
+        0.14,
+        0.18,
+        0.14
+      ],
+      "d7_rate": 0.14
+    },
+    {
+      "cohort_week": "2026-10-05",
+      "size": 59,
+      "retained_counts": [
+        27,
+        12,
+        9,
+        10,
+        5,
+        6,
+        11
+      ],
+      "rates": [
+        0.4576271186440678,
+        0.2033898305084746,
+        0.15254237288135594,
+        0.1694915254237288,
+        0.0847457627118644,
+        0.1016949152542373,
+        0.1864406779661017
+      ],
+      "d7_rate": 0.1864406779661017
+    }
+  ],
+  "trend": [
+    {
+      "date": "2026-09-07",
+      "value": 6,
+      "baseline": null,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-08",
+      "value": 4,
+      "baseline": null,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-09",
+      "value": 13,
+      "baseline": null,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-10",
+      "value": 17,
+      "baseline": null,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-11",
+      "value": 9,
+      "baseline": null,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-12",
+      "value": 7,
+      "baseline": null,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-13",
+      "value": 9,
+      "baseline": null,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-14",
+      "value": 6,
+      "baseline": 9.2857,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-15",
+      "value": 7,
+      "baseline": 9.2857,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-16",
+      "value": 14,
+      "baseline": 9.7143,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-17",
+      "value": 10,
+      "baseline": 9.8571,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-18",
+      "value": 12,
+      "baseline": 8.8571,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-19",
+      "value": 6,
+      "baseline": 9.2857,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-20",
+      "value": 6,
+      "baseline": 9.1429,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-21",
+      "value": 15,
+      "baseline": 8.7143,
+      "is_anomaly": true
+    },
+    {
+      "date": "2026-09-22",
+      "value": 10,
+      "baseline": 10.0,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-23",
+      "value": 10,
+      "baseline": 10.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-24",
+      "value": 13,
+      "baseline": 9.8571,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-25",
+      "value": 11,
+      "baseline": 10.2857,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-26",
+      "value": 8,
+      "baseline": 10.1429,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-27",
+      "value": 7,
+      "baseline": 10.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-28",
+      "value": 14,
+      "baseline": 10.5714,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-29",
+      "value": 12,
+      "baseline": 10.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-09-30",
+      "value": 13,
+      "baseline": 10.7143,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-01",
+      "value": 17,
+      "baseline": 11.1429,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-02",
+      "value": 9,
+      "baseline": 11.7143,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-03",
+      "value": 9,
+      "baseline": 11.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-04",
+      "value": 13,
+      "baseline": 11.5714,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-05",
+      "value": 8,
+      "baseline": 12.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-06",
+      "value": 10,
+      "baseline": 11.5714,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-07",
+      "value": 5,
+      "baseline": 11.2857,
+      "is_anomaly": true
+    },
+    {
+      "date": "2026-10-08",
+      "value": 9,
+      "baseline": 10.1429,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-09",
+      "value": 19,
+      "baseline": 9.0,
+      "is_anomaly": true
+    },
+    {
+      "date": "2026-10-10",
+      "value": 9,
+      "baseline": 10.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-11",
+      "value": 8,
+      "baseline": 10.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-12",
+      "value": 6,
+      "baseline": 9.7143,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-13",
+      "value": 8,
+      "baseline": 9.4286,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-14",
+      "value": 4,
+      "baseline": 9.1429,
+      "is_anomaly": true
+    },
+    {
+      "date": "2026-10-15",
+      "value": 7,
+      "baseline": 9.0,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-16",
+      "value": 8,
+      "baseline": 8.7143,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-17",
+      "value": 5,
+      "baseline": 7.1429,
+      "is_anomaly": false
+    },
+    {
+      "date": "2026-10-18",
+      "value": 5,
+      "baseline": 6.5714,
+      "is_anomaly": false
+    }
+  ],
+  "anomalies": {
+    "2026-09-21": {
+      "value": 15,
+      "baseline": 8.7143,
+      "deviation_ratio": 0.7213086535923712,
+      "by_channel": {
+        "Organic": 15
+      },
+      "by_team_size": {
+        "1-5": 15
+      },
+      "top_campaigns": {
+        "always_on": 15
+      }
+    },
+    "2026-10-07": {
+      "value": 5,
+      "baseline": 11.2857,
+      "deviation_ratio": -0.556961464508183,
+      "by_channel": {
+        "Organic": 5
+      },
+      "by_team_size": {
+        "1-5": 5
+      },
+      "top_campaigns": {
+        "always_on": 5
+      }
+    },
+    "2026-10-09": {
+      "value": 19,
+      "baseline": 9.0,
+      "deviation_ratio": 1.1111111111111112,
+      "by_channel": {
+        "Organic": 19
+      },
+      "by_team_size": {
+        "1-5": 19
+      },
+      "top_campaigns": {
+        "always_on": 19
+      }
+    },
+    "2026-10-14": {
+      "value": 4,
+      "baseline": 9.1429,
+      "deviation_ratio": -0.562502050771637,
+      "by_channel": {
+        "Organic": 4
+      },
+      "by_team_size": {
+        "1-5": 4
+      },
+      "top_campaigns": {
+        "always_on": 4
+      }
+    }
+  },
+  "scoped_event_count": 1430,
+  "user_records_count": 353,
+  "user_records": [
+    {
+      "user_id": "u_01328",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 0,
+      "signup_date": "2026-10-07",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_01473",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 0,
+      "signup_date": "2026-10-08",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01497",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 0,
+      "signup_date": "2026-10-08",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01539",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 0,
+      "signup_date": "2026-10-08",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01588",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 0,
+      "signup_date": "2026-10-07",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01613",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 0,
+      "signup_date": "2026-10-07",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "anon_base_00000",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00015",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00030",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00045",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00060",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00075",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00090",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00105",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00120",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00135",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00150",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00165",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00180",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00195",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00210",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00225",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00240",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00255",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00270",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00285",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00300",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00315",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00330",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00345",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00360",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00375",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00390",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00405",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00420",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00435",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00450",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00465",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00480",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00495",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00510",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00525",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00540",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00555",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00570",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00585",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00600",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00615",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00630",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00645",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00660",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00675",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00690",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00705",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00720",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00735",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00750",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00765",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00780",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00795",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00810",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00825",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00840",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00855",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00870",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00885",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00900",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00915",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00930",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00945",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00960",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00975",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_00990",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01005",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01020",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01035",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01050",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01065",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01080",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01095",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01110",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01125",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01140",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01155",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01170",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01185",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01200",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01215",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01230",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01245",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01260",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01275",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01290",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01305",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01320",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01335",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01350",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01365",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01380",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01395",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01410",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01425",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01440",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01455",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01470",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01485",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01500",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01515",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01530",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01545",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01560",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01575",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01590",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01605",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01620",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01635",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01650",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01665",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01680",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01695",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01710",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01725",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "anon_base_01740",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 1,
+      "signup_date": null,
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00169",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-11",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00297",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-09",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00308",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-11",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00383",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-18",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00467",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-16",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00474",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00496",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-15",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00541",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-16",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00664",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00688",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00695",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-25",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00783",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00792",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00899",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-21",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01052",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-03",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01182",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-04",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01204",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-03",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01233",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-09-29",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01322",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-06",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01365",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01426",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01477",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01478",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01536",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01545",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-11",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01568",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01638",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 2,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00115",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-13",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00145",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-12",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00175",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00206",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00259",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-13",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00266",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-11",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00338",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00349",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00354",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00395",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-18",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00500",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00566",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00592",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00639",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-20",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00694",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-27",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00759",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00855",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00860",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-25",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00863",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-25",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00888",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-21",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00903",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-27",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00930",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-26",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00935",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-25",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01035",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01045",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01054",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01090",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01095",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-01",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01101",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01106",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-29",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01147",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-01",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01168",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01207",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01243",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-03",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01271",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-04",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01275",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01289",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01331",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-06",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01355",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01378",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01436",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-11",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01529",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-07",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01551",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01554",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01563",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01604",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 3,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00012",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-09",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00108",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00146",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00165",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-12",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00251",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00284",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-11",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00318",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00356",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-20",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00387",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00425",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00441",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00453",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00526",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00532",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-18",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00539",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00575",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-18",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00600",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-18",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00718",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00799",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00806",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00911",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-27",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00971",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-26",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_00977",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-23",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01113",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01117",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01193",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01288",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-01",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01358",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01367",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01370",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01402",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-08",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01404",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01449",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01460",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-06",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01476",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01522",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01593",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 0
+    },
+    {
+      "user_id": "u_01615",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 4,
+      "signup_date": "2026-10-11",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00009",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-08",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00036",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00046",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-13",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00048",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-07",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00049",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-12",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00050",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-11",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00060",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00075",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00084",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-12",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00122",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-07",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00162",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-13",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00199",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-12",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00226",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-13",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00241",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-11",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00269",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-09",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00291",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-08",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00301",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00303",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00309",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-10",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00313",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-12",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00319",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-07",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00344",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-18",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00346",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-20",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00364",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-16",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00372",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00377",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-18",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00382",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-20",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_00401",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-14",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00412",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-16",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00437",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-15",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00479",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00551",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-16",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00552",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-14",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00559",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-17",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00570",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00574",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-20",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00602",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00616",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-16",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00648",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-19",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00669",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-23",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00670",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 6
+    },
+    {
+      "user_id": "u_00673",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00719",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-23",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00735",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_00765",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-26",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00780",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-26",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00802",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-26",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00803",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-23",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_00805",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00807",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-25",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00810",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00827",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-25",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00833",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-27",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00842",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-21",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00858",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00907",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-25",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00908",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-23",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00917",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_00919",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-26",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00924",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-26",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_00951",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-22",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00953",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-21",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00970",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00973",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-24",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_00984",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-23",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00987",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-27",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_00988",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-21",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01022",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01029",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-04",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01034",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01042",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01065",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01068",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-29",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01075",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01079",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_01085",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01099",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01118",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-04",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01122",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-03",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01125",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_01136",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-01",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01151",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01156",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01165",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01174",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_01191",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-29",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01196",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-03",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01210",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-04",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01223",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01225",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-29",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01238",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-01",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01244",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-03",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01259",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-30",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01261",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-09-28",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01303",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-02",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01329",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-11",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01348",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01357",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01383",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-06",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01393",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-07",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01419",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01430",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-08",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01453",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-11",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01466",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01472",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01479",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 1
+    },
+    {
+      "user_id": "u_01481",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-08",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01493",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-11",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01500",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-06",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01511",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-07",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01542",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 2
+    },
+    {
+      "user_id": "u_01567",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-09",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01572",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-11",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01594",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-07",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01597",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-05",
+      "core_actions_7d": 3
+    },
+    {
+      "user_id": "u_01598",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-06",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01606",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 5
+    },
+    {
+      "user_id": "u_01616",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 4
+    },
+    {
+      "user_id": "u_01639",
+      "channel": "Organic",
+      "team_size_band": "1-5",
+      "reached_step": 5,
+      "signup_date": "2026-10-10",
+      "core_actions_7d": 1
+    }
+  ],
+  "cleaning": {
+    "raw_row_count": 12000,
+    "clean_row_count": 11765,
+    "duplicate_rows_removed": 235,
+    "non_utc_offset_rows": 364
+  }
+}
+
+$ node scripts/node_parity.mjs
+exit_code=0
+PASS | default_unfiltered | activated=913 | funnel=[3938,1621,1424,1164,913] | scoped_events=11765
+PASS | channel_Organic | activated=293 | funnel=[851,501,456,375,293] | scoped_events=3321
+PASS | channel_PaidSearch | activated=210 | funnel=[1003,403,342,277,210] | scoped_events=2891
+PASS | channel_Social | activated=151 | funnel=[1006,337,268,201,151] | scoped_events=2458
+PASS | band_1-5 | activated=408 | funnel=[1686,783,677,530,408] | scoped_events=5319
+PASS | band_6-20 | activated=304 | funnel=[1360,528,468,398,304] | scoped_events=3962
+PASS | band_21+ | activated=201 | funnel=[892,310,279,236,201] | scoped_events=2484
+PASS | cross_Organic_1-5 | activated=119 | funnel=[347,230,203,157,119] | scoped_events=1430
+PASS | cross_PaidSearch_6-20 | activated=58 | funnel=[491,124,103,83,58] | scoped_events=1049
+PASS | cross_Social_21+ | activated=30 | funnel=[172,56,46,36,30] | scoped_events=430
+PASS | date_mid_2w | activated=344 | funnel=[1429,643,552,444,344] | scoped_events=4543
+PASS | date_first7d_no_anomaly | activated=173 | funnel=[568,330,290,239,173] | scoped_events=1912
+PASS | date_plus_channel_empty_check | activated=0 | funnel=[7,0,0,0,0] | scoped_events=10
+PASS | metric_sign_up | activated=913 | funnel=[3938,1621,1424,1164,913] | scoped_events=11765
+PASS | metric_first_core_action | activated=913 | funnel=[3938,1621,1424,1164,913] | scoped_events=11765
+PASS | social_twitter_anomaly_0919 | activated=68 | funnel=[611,174,137,96,68] | scoped_events=1314
+
+$ chrome --headless=new --window-size=1440,900 --dump-dom http://localhost:8916/?uitest=1
+all_pass=True, tests=9, passed=9
+base_checks={"no_horizontal_scroll": true, "scroll_width": 1440, "inner_width": 1440, "kpi_four_on_same_row": true, "kpi_four_equal_grid_span": true, "kpi_min_text_contrast": 7.58, "funnel_row_count": 5, "heatmap_row_count": 5, "export_rows": 11765, "export_csv_data_lines": 11765, "scoped_event_count": 11765, "export_rows_match_scoped": true}
+
+$ python3 scripts/verify_all.py --write-manifest (in clean dir)
+[PASS] four_part_structure_complete — 14 required files checked
+[PASS] csv_identical_and_12000_rows — identical=True, data_rows=12000
+[PASS] verify_metrics_self_test — SELF-TEST PASSED: dedupe, timezone equivalence, UTM alias, 7-day activation boundary
+[PASS] default_metrics_exact_values — activated=913, funnel=[3938, 1621, 1424, 1164, 913], anomalies=['2026-09-19', '2026-09-28', '2026-10-07']
+[PASS] cross_filter_organic_1_5 — scoped=1430, activated=119
+[PASS] node_python_16_case_parity — pass_cases=16/16
+[PASS] manifest_written — 29 entries
+
+SUMMARY: 7 passed, 0 skipped, 0 failed
+ALL CHECKS PASSED
+
+$ python3 scripts/verify_all.py (in clean dir, full verification incl. MANIFEST)
+[PASS] four_part_structure_complete — 14 required files checked
+[PASS] csv_identical_and_12000_rows — identical=True, data_rows=12000
+[PASS] verify_metrics_self_test — SELF-TEST PASSED: dedupe, timezone equivalence, UTM alias, 7-day activation boundary
+[PASS] default_metrics_exact_values — activated=913, funnel=[3938, 1621, 1424, 1164, 913], anomalies=['2026-09-19', '2026-09-28', '2026-10-07']
+[PASS] cross_filter_organic_1_5 — scoped=1430, activated=119
+[PASS] node_python_16_case_parity — pass_cases=16/16
+[PASS] manifest_sha256_integrity — 29 files verified
+
+SUMMARY: 7 passed, 0 skipped, 0 failed
+ALL CHECKS PASSED

@@ -1,0 +1,247 @@
+{
+  "total_cases": 16,
+  "passed": 16,
+  "all_pass": true,
+  "results": [
+    {
+      "case": "default_unfiltered",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 913,
+      "funnel_counts": [
+        3938,
+        1621,
+        1424,
+        1164,
+        913
+      ],
+      "scoped_event_count": 11765
+    },
+    {
+      "case": "channel_Organic",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 293,
+      "funnel_counts": [
+        851,
+        501,
+        456,
+        375,
+        293
+      ],
+      "scoped_event_count": 3321
+    },
+    {
+      "case": "channel_PaidSearch",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 210,
+      "funnel_counts": [
+        1003,
+        403,
+        342,
+        277,
+        210
+      ],
+      "scoped_event_count": 2891
+    },
+    {
+      "case": "channel_Social",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 151,
+      "funnel_counts": [
+        1006,
+        337,
+        268,
+        201,
+        151
+      ],
+      "scoped_event_count": 2458
+    },
+    {
+      "case": "band_1-5",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 408,
+      "funnel_counts": [
+        1686,
+        783,
+        677,
+        530,
+        408
+      ],
+      "scoped_event_count": 5319
+    },
+    {
+      "case": "band_6-20",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 304,
+      "funnel_counts": [
+        1360,
+        528,
+        468,
+        398,
+        304
+      ],
+      "scoped_event_count": 3962
+    },
+    {
+      "case": "band_21+",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 201,
+      "funnel_counts": [
+        892,
+        310,
+        279,
+        236,
+        201
+      ],
+      "scoped_event_count": 2484
+    },
+    {
+      "case": "cross_Organic_1-5",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 119,
+      "funnel_counts": [
+        347,
+        230,
+        203,
+        157,
+        119
+      ],
+      "scoped_event_count": 1430
+    },
+    {
+      "case": "cross_PaidSearch_6-20",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 58,
+      "funnel_counts": [
+        491,
+        124,
+        103,
+        83,
+        58
+      ],
+      "scoped_event_count": 1049
+    },
+    {
+      "case": "cross_Social_21+",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 30,
+      "funnel_counts": [
+        172,
+        56,
+        46,
+        36,
+        30
+      ],
+      "scoped_event_count": 430
+    },
+    {
+      "case": "date_mid_2w",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 344,
+      "funnel_counts": [
+        1429,
+        643,
+        552,
+        444,
+        344
+      ],
+      "scoped_event_count": 4543
+    },
+    {
+      "case": "date_first7d_no_anomaly",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 173,
+      "funnel_counts": [
+        568,
+        330,
+        290,
+        239,
+        173
+      ],
+      "scoped_event_count": 1912
+    },
+    {
+      "case": "date_plus_channel_empty_check",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 0,
+      "funnel_counts": [
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoped_event_count": 10
+    },
+    {
+      "case": "metric_sign_up",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 913,
+      "funnel_counts": [
+        3938,
+        1621,
+        1424,
+        1164,
+        913
+      ],
+      "scoped_event_count": 11765
+    },
+    {
+      "case": "metric_first_core_action",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 913,
+      "funnel_counts": [
+        3938,
+        1621,
+        1424,
+        1164,
+        913
+      ],
+      "scoped_event_count": 11765
+    },
+    {
+      "case": "social_twitter_anomaly_0919",
+      "pass": true,
+      "diff_count": 0,
+      "diffs_sample": [],
+      "kpi_activated": 68,
+      "funnel_counts": [
+        611,
+        174,
+        137,
+        96,
+        68
+      ],
+      "scoped_event_count": 1314
+    }
+  ]
+}
